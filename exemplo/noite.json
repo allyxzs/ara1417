@@ -1,0 +1,20 @@
+{
+  "nights": [
+    {
+      "label": "tonight",
+      "kp": 5,
+      "latitude": 64.1,
+      "darkness_hours": 7,
+      "cloud_pct": 15,
+      "moon_pct": 30
+    },
+    {
+      "label": "weekend",
+      "kp": 7,
+      "latitude": 64.1,
+      "darkness_hours": 8,
+      "cloud_pct": 5,
+      "moon_pct": 10
+    }
+  ]
+}
